@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 8" shape-rendering="crispEdges">
-  <title>Platform edge</title>
-  <defs>
-    <pattern id="tiles" width="12" height="8" patternUnits="userSpaceOnUse">
-      <path fill="#666" d="M0 0h12v1H0zM0 5h12v1H0zM2 2h8v2H2z"/>
-    </pattern>
-  </defs>
-  <rect width="400" height="8" fill="url(#tiles)"/>
-</svg>

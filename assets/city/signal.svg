@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 18" shape-rendering="crispEdges">
-  <title>Signal lights</title>
-  <path fill="#666" d="M0 8h14V4h18v10H14v-4H0z"/>
-  <path fill="#222" d="M15 5h16v8H15z"/>
-  <path fill="#aaa" d="M17 7h3v4h-3zM22 7h3v4h-3z"/>
-  <path fill="#fff" d="M27 7h3v4h-3z"/>
-</svg>
