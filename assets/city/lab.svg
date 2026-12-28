@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="126" viewBox="0 0 400 63" shape-rendering="crispEdges">
+  <title>A cat beside glowing monitors in the underground workshop</title>
+  <defs>
+    <pattern id="stone" width="25" height="10" patternUnits="userSpaceOnUse">
+      <rect width="25" height="10" fill="#151515"/>
+      <path fill="#252525" d="M0 0h12v4H0zM13 0h11v4H13zM0 5h6v4H0zM7 5h11v4H7zM19 5h6v4h-6z"/>
+    </pattern>
+    <g id="rack">
+      <path fill="#777" d="M0 0h23v35H0z"/>
+      <path fill="#101010" d="M2 1h19v32H2z"/>
+      <path fill="#555" d="M3 3h17v7H3zM3 12h17v7H3zM3 21h17v10H3z"/>
+      <path fill="#ccc" d="M5 5h2v2H5zM9 5h2v2H9zM5 14h2v2H5zM14 14h4v1h-4zM6 24h6v1H6z"/>
+    </g>
+    <g id="monitor">
+      <path fill="#888" d="M2 0h25v2h2v16H0V2h2zM12 18h5v3h-5z"/>
+      <path fill="#ddd" d="M2 0h25v1H2zM1 2h1v14H1zM24 16h2v1h-2z"/>
+      <path fill="#111" d="M3 2h23v13H3z"/>
+    </g>
+    <g id="conduit" fill="none">
+      <path stroke="#101010" stroke-width="8" d="M0 8h50v17h21v12h28"/>
+      <path stroke="#666" stroke-width="5" d="M0 8h50v17h21v12h28"/>
+      <path stroke="#aaa" d="M0 7h51v17h21v12h27"/>
+    </g>
+  </defs>
+  <path fill="url(#stone)" d="M0 0h400v8h-13v8h-19v11h-12v6h-16v9h-17v11h-17v6H91v-5H77v-8H62V36H46V26H29V16H13V9H0z"/>
+  <use xlink:href="#conduit"/>
+  <use xlink:href="#conduit" transform="translate(400 0) scale(-1 1)"/>
+  <path fill="#666" d="M92 57V19h6v-7h7V6h190v6h7v7h6v38z"/>
+  <path fill="#111" d="M95 55V20h6v-6h6V9h186v5h6v6h6v35z"/>
+  <path fill="url(#stone)" d="M101 53V22h4v-6h6v-5h178v5h6v6h4v31z"/>
+  <path fill="none" stroke="#777" stroke-width="2" d="M131 8v12h9V8m118 0v14h9V8m-20 0v10h11"/>
+  <path fill="#555" d="M166 10h68v5h-68zM133 44h134v4H133zM137 48h4v5h-4zM259 48h4v5h-4z"/>
+  <path fill="#eee" d="M170 12h60v2h-60zM133 44h134v1H133z"/>
+  <use xlink:href="#rack" x="106" y="18"/>
+  <use xlink:href="#rack" x="271" y="18"/>
+  <use xlink:href="#monitor" x="153" y="23"/>
+  <use xlink:href="#monitor" x="186" y="23"/>
+  <path fill="#aaa" d="M158 34l7-6 3 3 4-4 6 7zM191 27h13v1h-13zM193 29h16v1h-16zM193 31h9v1h-9zM191 33h14v1h-14z"/>
+  <!-- Cat and curled tail -->
+  <path fill="#ddd" d="M225 25h2v2h2v1h6v-1h2v-2h2v10h-2v2h3v2h2v3h4v-4h-2v-2h3v2h1v5h-2v1h-22v-2h2v-6h-2v-8h1z"/>
+  <path fill="#777" d="M232 37h4v3h2v2h-6zM230 28h3v3h-3zM237 26h2v4h-2z"/>
+  <path fill="#111" d="M227 31h2v2h-2zM234 31h2v2h-2zM231 34h1v1h-1zM228 41h1v3h-1z"/>
+  <path fill="#999" d="M94 53h212v2H94z"/>
+</svg>

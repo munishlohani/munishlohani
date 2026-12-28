@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="180" viewBox="0 0 400 90" shape-rendering="crispEdges">
+  <title>Underground railway with vaulted brickwork and a mountain mosaic</title>
+  <defs>
+    <pattern id="brick" width="12" height="6" patternUnits="userSpaceOnUse">
+      <rect width="12" height="6" fill="#242424"/>
+      <path fill="#333" d="M0 0h11v2H0zM0 3h5v2H0zM6 3h6v2H6z"/>
+    </pattern>
+    <pattern id="gravel" width="33" height="9" patternUnits="userSpaceOnUse">
+      <rect width="33" height="9" fill="#242424"/>
+      <path fill="#393939" d="M2 2h5v3H2zM4 1h4v2H4zM21 5h6v2h-6zM13 2h3v2h-3z"/>
+      <path fill="#101010" d="M8 6h6v2H8zM26 1h5v2h-5zM18 3h2v2h-2z"/>
+    </pattern>
+    <pattern id="frieze" width="8" height="5" patternUnits="userSpaceOnUse">
+      <rect width="8" height="5" fill="#171717"/>
+      <path fill="#888" d="M0 0h2v2h2v1H2v2H0zM5 1h2v3H5z"/>
+    </pattern>
+    <pattern id="rails" width="14" height="12" patternUnits="userSpaceOnUse">
+      <rect width="14" height="12" fill="#151515"/>
+      <path fill="#484848" d="M2 0h4v12H2z"/>
+    </pattern>
+    <g id="vault">
+      <path fill="#777" d="M0 69V38h3v-4h5v-4h7v-3h65v3h7v4h5v4h3v31z"/>
+      <path fill="#101010" d="M2 69V40h3v-4h5v-4h7v-3h61v3h7v4h5v4h3v29z"/>
+      <path fill="url(#brick)" d="M5 69V43h3v-5h5v-3h8v-3h53v3h8v3h5v5h3v26z"/>
+      <path fill="#171717" d="M26 35h43v5H26z"/>
+      <path fill="#eee" d="M29 36h37v2H29z"/>
+    </g>
+    <g id="column">
+      <path fill="#181818" d="M0 38h18v5h-3v22h3v5H0v-5h3V43H0z"/>
+      <path fill="#626262" d="M1 38h16v3H1zM4 43h8v22H4zM2 65h14v3H2z"/>
+      <path fill="#bbb" d="M1 38h16v1H1zM4 43h2v21H4zM2 65h14v1H2z"/>
+      <path fill="#121212" d="M4 46h10v10H4z"/>
+      <path fill="#eee" d="M6 48h2v6H6zM10 48h2v6h-2z"/>
+    </g>
+    <g id="bench">
+      <path fill="#111" d="M0 62h32v5H0zM3 66h2v4H3zM27 66h2v4h-2z"/>
+      <path fill="#aaa" d="M1 61h30v1H1zM1 63h30v1H1zM0 65h32v1H0z"/>
+    </g>
+    <g id="step">
+      <path fill="#777" d="M0 0h23v4H0z"/>
+      <path fill="#ccc" d="M0 0h23v1H0z"/>
+      <path fill="#222" d="M0 3h23v1H0z"/>
+    </g>
+    <g id="window">
+      <path fill="#171717" d="M0 0h15v14H0z"/>
+      <path fill="#555" d="M1 1h12v11H1z"/>
+      <path fill="#aaa" d="M2 1h2v10H2zM5 1h4v2H5z"/>
+    </g>
+  </defs>
+  <rect width="400" height="90" fill="#141414"/>
+  <path fill="url(#gravel)" d="M0 4h400v15H0z"/>
+  <path fill="#777" d="M0 3h400v2H0zM0 15h400v2H0z"/>
+  <path fill="url(#brick)" d="M0 18h400v52H0z"/>
+  <path fill="url(#frieze)" d="M0 20h350v5H0z"/>
+  <use xlink:href="#vault" x="23"/>
+  <use xlink:href="#vault" x="128"/>
+  <use xlink:href="#vault" x="233"/>
+  <!-- Snow peaks and a stupa in the tiled station mural -->
+  <path fill="#171717" d="M138 42h75v26h-75z"/>
+  <path fill="#555" d="M139 54l12-7 8 4 13-8 10 9 8-5 12 7 10-5v18h-73z"/>
+  <path fill="#ddd" d="M139 54l12-7 8 4 13-8 10 9-10-6-6 4 1-2-8 5-8-4zM182 52l8-5 12 7-12-4z"/>
+  <path fill="#222" d="M139 58h6v-3h7v2h8v3h8v5h16v-6h10v-4h7v3h11v9h-73z"/>
+  <path fill="#ccc" d="M160 65h30v-2h-4v-2h-3v-2h-5v-4h-2v-5h-2v5h-2v4h-5v2h-3v2h-4z"/>
+  <use xlink:href="#bench" x="262"/>
+  <use xlink:href="#column" x="9"/>
+  <use xlink:href="#column" x="114"/>
+  <use xlink:href="#column" x="219"/>
+  <use xlink:href="#column" x="324"/>
+  <!-- Stairs and handrail -->
+  <path fill="#101010" d="M332 71l46-65h22v65z"/>
+  <use xlink:href="#step" x="332" y="66"/>
+  <use xlink:href="#step" x="335" y="62"/>
+  <use xlink:href="#step" x="338" y="58"/>
+  <use xlink:href="#step" x="341" y="54"/>
+  <use xlink:href="#step" x="344" y="50"/>
+  <use xlink:href="#step" x="347" y="46"/>
+  <use xlink:href="#step" x="350" y="42"/>
+  <use xlink:href="#step" x="353" y="38"/>
+  <use xlink:href="#step" x="356" y="34"/>
+  <use xlink:href="#step" x="359" y="30"/>
+  <use xlink:href="#step" x="362" y="26"/>
+  <use xlink:href="#step" x="365" y="22"/>
+  <use xlink:href="#step" x="368" y="18"/>
+  <use xlink:href="#step" x="371" y="14"/>
+  <use xlink:href="#step" x="374" y="10"/>
+  <use xlink:href="#step" x="377" y="6"/>
+  <path fill="none" stroke="#aaa" stroke-width="2" d="M327 69V59l42-56h31M339 43v11m12-27v11m12-27v11"/>
+  <path fill="#666" d="M0 70h400v6H0z"/>
+  <path fill="#ddd" d="M0 70h400v2H0z"/>
+  <path fill="url(#rails)" d="M0 78h400v12H0z"/>
+  <path fill="#888" d="M0 80h400v1H0zM0 86h400v1H0z"/>
+  <!-- Local train -->
+  <path fill="#111" d="M0 40h81v2h6v4h3v5h3v7h3v16h-5v5H0z"/>
+  <path fill="#bcbcbc" d="M0 42h80v2h5v4h3v6h3v7h3v10H0z"/>
+  <path fill="#444" d="M0 45h81v1H0zM0 63h93v3H0zM0 69h93v2H0z"/>
+  <use xlink:href="#window" x="-2" y="48"/>
+  <use xlink:href="#window" x="16" y="48"/>
+  <use xlink:href="#window" x="34" y="48"/>
+  <path fill="#222" d="M53 47h17v24H53zM74 48h11v6h3v7H74z"/>
+  <path fill="#777" d="M54 48h7v22h-7zM62 48h7v22h-7zM76 49h6v10h-6z"/>
+  <path fill="#111" d="M55 49h5v11h-5zM63 49h5v11h-5z"/>
+  <path fill="#fff" d="M86 64h7v3h-7zM0 42h79v1H0z"/>
+  <path fill="#555" d="M10 74h6v4h-6zM23 74h6v4h-6zM67 74h6v4h-6zM80 74h6v4h-6z"/>
+</svg>

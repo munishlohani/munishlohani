@@ -1,109 +1,41 @@
-
 <div align="center">
-
-<!-- ORIGINAL CAT GIF — KEEP THIS! -->
-<img src="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUyM2F4aGt6MmY4Zzk0cWpleHl3ZnhoeTE1MHY5b2QxamthMnNxdnhoYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ule4vhcY1xEKQ/giphy.gif" width="65%" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&amp;size=17&amp;duration=1&amp;pause=100000&amp;color=FFFFFF&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=60&amp;lines=MUNISH+LOHANI&amp;repeat=false" />
-
-<br/>
-
-### Hi, I'm Munish : )
-
-Contact me via
-
-<a href="mailto:munish.lohani@gmail.com">Email</a> ·
-<a href="https://www.linkedin.com/in/munish-lohani/">LinkedIn</a> ·
-
-<br/>
-
-<a href="mailto:munish.lohani@gmail.com">
-<img src="./gmail.png" width="30" alt="Email"/>
-</a>
-&nbsp;&nbsp;
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/munish-lohani/">
-<img src="./linkedln.png" width="30" alt="LinkedIn"/>
-</a>
-
+  <h3>
+    <img src="./assets/city/night-sky.svg" width="100%" alt="Moonlight above the city sign"><br>
+    <samp>Munish Lohani</samp>
+  </h3>
+  <kbd>Hi! I'm munish : )</kbd>
+  <br>
+  <a href="#city-about"><kbd>ABOUT</kbd></a>
+  &nbsp; <img src="./assets/city/signal.svg" width="32" alt=""> &nbsp;
+  <a href="#city-underground"><kbd>UNDERGROUND</kbd> <img src="./assets/city/stairs-icon.svg" width="16" alt="↓"></a>
+  <br>
+  <img src="./assets/city/surface.svg" width="100%" align="top" alt="The Himalayas behind a Kathmandu crossroads with a stupa, pagoda roofs, cars, cats and a dog"><br>
+  <a name="city-underground"></a><img src="./assets/city/metro.svg" width="100%" align="top" alt="Underground station beneath the crossing">
 </div>
 
----
-
-<!-- ================= ABOUT ================= -->
-
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&amp;size=11&amp;duration=1&amp;pause=100000&amp;color=FFFFFF&amp;center=true&amp;width=500&amp;height=35&amp;lines=A+LITTLE+ABOUT+ME&amp;repeat=false" />
-
-<br/><br/>
-
-<table width="90%">
-<tr>
-<td width="42%" align="center" valign="middle">
-
-<img src="./pixel-cat.svg" width="220" alt="Pixel art cat at a computer"/>
-
-</td>
-
-<td width="58%" valign="middle">
-
-**curious by nature.**
-
-occasionally overthinking.
-
-always exploring something new.
-
-<br/>
-
-currently interested in AI, machine learning, and building interesting things.
-
-<br/>
-
-<sub>one Google search away from a new obsession.</sub>
-
-</td>
-</tr>
-</table>
-
+  <img src="./assets/city/projects-icon.svg" width="16" alt=""> <a href="https://github.com/munishlohani?tab=repositories"><samp>Projects</samp></a>
+  &nbsp; <img src="./assets/city/experiments-icon.svg" width="16" alt=""> <a href="#city-experiments"><samp>Experiments</samp></a>
+  &nbsp; <img src="./assets/city/contact-icon.svg" width="16" alt=""> <a href="#city-contact"><samp>Contact</samp></a><br>
+  <img src="./assets/city/platform-edge.svg" width="100%" alt="">
 </div>
 
----
-
-<!-- ================= CONTRIBUTIONS ================= -->
-
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&amp;size=10&amp;duration=1&amp;pause=100000&amp;color=FFFFFF&amp;center=true&amp;width=600&amp;height=35&amp;lines=CONTRIBUTION+HISTORY&amp;repeat=false" />
-
-<br/><br/>
-
-<img src="https://ghchart.rshah.org/808080/munishlohani" width="100%" alt="GitHub contribution calendar"/>
-
+  <a name="city-about"></a>
+  <strong><samp>ABOUT</samp></strong><br>
+  <samp>Curious by nature. Usually one Google search away from a new obsession.</samp>
+  <details>
+    <summary><samp>Cat cam</samp></summary>
+    <img src="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUyM2F4aGt6MmY4Zzk0cWpleHl3ZnhoeTE1MHY5b2QxamthMnNxdnhoYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ule4vhcY1xEKQ/giphy.gif" width="280" alt="The original cat meme">
+  </details>
 </div>
 
----
-
-<!-- ================= FOOTER ================= -->
-
 <div align="center">
-
-<br/>
-
-<pre>
-"stay curious. take the scenic route."
-
-thanks for stopping by : )
-</pre>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=munishlohani&amp;style=flat-square&amp;color=808080&amp;label=VISITORS" />
-
-<br/><br/>
-
-<sub>© Munish Lohani</sub>
-
+  <a name="city-experiments"></a>
+  <img src="./assets/city/lab.svg" width="100%" alt="A cat in the workshop beneath the station"><br>
+  <strong><samp>EXPERIMENTS</samp></strong><br>
+  <samp>I’m exploring AI and machine learning through small projects.</samp>
+  <br><br>
+  <a name="city-contact"></a>
+  <a href="mailto:munish.lohani@gmail.com"><samp>munish.lohani@gmail.com</samp></a> · <a href="https://www.linkedin.com/in/munish-lohani/"><samp>LinkedIn</samp></a>
 </div>

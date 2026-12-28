@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 36" shape-rendering="crispEdges">
+  <title>Moon over the hanging sign</title>
+  <defs>
+    <path id="star" d="M0 2h2V0h1v2h2v1H3v2H2V3H0Z"/>
+    <g id="lamp">
+      <path fill="#737373" d="M0 0h12v4H0z"/>
+      <path fill="#ddd" d="M2 2h8v2H2z"/>
+    </g>
+  </defs>
+  <g fill="#888">
+    <path d="M14 7h1v1h-1zM33 22h2v1h-2zM83 5h1v1h-1zM101 16h1v1h-1zM132 6h1v1h-1zM167 12h1v1h-1zM213 7h1v1h-1zM250 16h1v1h-1zM288 5h1v1h-1zM333 18h1v1h-1zM381 4h1v1h-1zM391 28h2v1h-2z"/>
+    <use href="#star" x="52" y="10"/><use href="#star" x="229" y="12"/><use href="#star" x="312" y="8"/>
+  </g>
+  <path fill="#ccc" d="M352 4h10v2h3v3h2v10h-2v3h-3v2h-10v-2h-3v-3h-2V9h2V6h3z"/>
+  <path fill="#999" d="M350 10h3V8h4v4h-2v2h-5zM359 16h4v3h-4zM354 20h2v2h-2z"/>
+  <path fill="#555" d="M22 33h70v-2h24v-4h168v4h24v2h70v1h-72v-2h-24v-3H118v3H94v2H22z"/>
+  <path fill="#888" d="M115 24h170v2H115zM122 26h2v10h-2zM276 26h2v10h-2z"/>
+  <use href="#lamp" x="134" y="26"/><use href="#lamp" x="194" y="26"/><use href="#lamp" x="254" y="26"/>
+</svg>

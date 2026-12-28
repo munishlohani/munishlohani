@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="356" viewBox="0 0 400 178" shape-rendering="crispEdges">
+  <title>Moonlit Kathmandu crossroads beneath the Himalayas</title>
+  <defs>
+    <pattern id="lit" width="15" height="14" patternUnits="userSpaceOnUse">
+      <rect width="15" height="14" fill="#303030"/>
+      <path fill="#777" d="M1 1h3v2H1zM6 1h3v2H6zM11 5h3v2h-3zM6 10h3v2H6z"/>
+      <path fill="#ccc" d="M6 5h3v2H6zM1 10h3v2H1z"/>
+    </pattern>
+    <pattern id="tiles" width="6" height="4" patternUnits="userSpaceOnUse">
+      <rect width="6" height="4" fill="#363636"/>
+      <path fill="#666" d="M0 0h5v1H0zM1 1h1v2H1zM3 3h3v1H3z"/>
+    </pattern>
+    <pattern id="lattice" width="4" height="5" patternUnits="userSpaceOnUse">
+      <rect width="4" height="5" fill="#444"/>
+      <path fill="#ddd" d="M0 0h3v4H0z"/>
+    </pattern>
+    <g id="tower">
+      <path fill="#999" d="M7 0h1v13H7zM4 11h7v3H4zM1 14h13v60H1z"/>
+      <path fill="#151515" d="M0 16h16v58H0z"/>
+      <path fill="url(#lit)" d="M2 17h10v56H2z"/>
+      <path fill="#bbb" d="M13 16h1v39h-1z"/>
+    </g>
+    <g id="roof">
+      <path fill="#111" d="M-53 15h106v5H41v4h-82v-4h-12z"/>
+      <path fill="url(#tiles)" d="M-5 0H5l42 15h7v3H-54v-3h7z"/>
+      <path fill="#eee" d="M-54 14h7L-5 0H5l42 14h7v2h-8L4 2h-8l-42 14h-8z"/>
+      <path stroke="#aaa" stroke-width="2" stroke-dasharray="3 3" d="M-45 20h90"/>
+    </g>
+    <g id="temple">
+      <path fill="#181818" d="M-42 57h84v63h-84zM-30 29h60v42h-60zM-15 13h30v27h-30z"/>
+      <path fill="url(#lattice)" d="M-12 21h24v9h-24zM-25 45h50v12h-50zM-36 81h72v26h-72z"/>
+      <path fill="#161616" d="M-7 20h3v38h-3zM4 20h3v38H4zM-18 45h4v65h-4zM14 45h4v65h-4zM-10 79h20v41h-20z"/>
+      <path fill="#aaa" d="M-40 80h2v33h-2zM38 80h2v33h-2zM-13 80h2v33h-2zM11 80h2v33h-2zM-18 113h36v2h-36zM-21 117h42v2h-42z"/>
+      <path fill="#ddd" d="M-1 0h2v8H-1zM-3 6h6v4h-6z"/>
+      <use xlink:href="#roof" transform="translate(0 9) scale(.52 .6)"/>
+      <use xlink:href="#roof" transform="translate(0 29) scale(.79 .75)"/>
+      <use xlink:href="#roof" y="57"/>
+    </g>
+    <g id="lamp">
+      <path fill="#090909" d="M0 0h12v5H4v27h2v4h-8v-4h2z"/>
+      <path fill="#999" d="M1 4h1v26H1z"/>
+      <path fill="#fff" d="M1 1h10v3H1z"/>
+    </g>
+    <g id="side">
+      <path fill="#444" d="M0 128h119l75-18-65 26H0z"/>
+      <path fill="#202020" d="M0 127h120l61-18-55 17H0z"/>
+      <path fill="#888" d="M0 128h131l62-19-63 25H0z"/>
+      <path fill="#ddd" d="M0 134h130l63-25-62 27H0z"/>
+      <use xlink:href="#lamp" x="111" y="94"/>
+      <use xlink:href="#lamp" transform="translate(147 97) scale(.7)"/>
+      <use xlink:href="#lamp" transform="translate(168 99) scale(.45)"/>
+      <use xlink:href="#lamp" transform="translate(181 101) scale(.28)"/>
+      <path fill="#ddd" d="M78 138h47l-6 3H71zM64 144h47l-7 3H57zM50 150h47l-7 3H43zM36 156h47l-7 3H29z"/>
+    </g>
+    <g id="car">
+      <path fill="#080808" d="M0 8h5l5-7h18l6 7h5v9H0z"/>
+      <path fill="#aaa" d="M1 9h5l5-7h16l6 7h5v6H1z"/>
+      <path fill="#222" d="M8 9l4-6h6v6zM20 3h6l5 6H20zM32 12h6v2h-6z"/>
+      <path fill="#fff" d="M1 10h2v2H1zM33 10h5v2h-5zM12 1h15v1H12z"/>
+      <path fill="#111" d="M5 13h7v6H5zM25 13h7v6h-7z"/>
+      <path fill="#777" d="M7 14h3v4H7zM27 14h3v4h-3z"/>
+    </g>
+    <g id="cat">
+      <path fill="#ccc" d="M1 0l2 2h3l2-2v6H6l3 5h2V8h1v5H2V6H1z"/>
+      <path fill="#111" d="M2 3h2v1H2zM6 3h1v1H6zM4 9h1v4H4z"/>
+    </g>
+    <g id="screen">
+      <rect width="74" height="34" fill="#080808"/>
+      <rect x="2" y="2" width="70" height="29" stroke="#eee" fill="#121212"/>
+      <path fill="#ccc" d="M8 32h8v1H8zM33 32h8v1h-8zM58 32h8v1h-8z"/>
+      <path fill="#888" d="M5 5h2v2H5zM67 5h2v2h-2zM5 26h2v2H5zM67 26h2v2h-2z"/>
+    </g>
+  </defs>
+  <!-- Snowline and foothills -->
+  <path fill="#666" d="M0 65l52-24 21 7 37-23 15 9 18-5 12 4 22-12 6 2 15-16 23 21 7-3 16 11 29-20 14 14 13-3 40 24 60-15v88H0z"/>
+  <path fill="#eee" d="M73 48l37-23 15 9 18-5 12 4 22-12 6 2 15-16 23 21 7-3 16 11 29-20 14 14 13-3 40 24-40-20-15 4-11-13 3 12-7-6-28 14-14-12-9 4-16-15 7 14-13-9-12 13 9-19-12 11-6-3-23 12-10-5-20 6-12-10-9 11 2-6z"/>
+  <path fill="#3e3e3e" d="M0 68l84-21 27 7 42-12 36 13 26-10 33 7 47-12 36 15 69 4v69H0z"/>
+  <path fill="url(#lit)" d="M0 63h103V49h14v12h15V48h9v11h8v9h10V56h10v7h8v-8h11v11h17V56h9v9h23V52h10v14h16V47h16v9h16V35h16v25h89v53H0z"/>
+  <use xlink:href="#tower" x="127" y="32"/>
+  <use xlink:href="#tower" x="151" y="40"/>
+  <use xlink:href="#tower" x="252" y="30"/>
+  <use xlink:href="#tower" x="276" y="17"/>
+  <!-- Stupa and prayer flags -->
+  <path stroke="#ccc" stroke-dasharray="2 2" stroke-width="2" fill="none" d="M188 71l34-16 34 16"/>
+  <path fill="#eee" d="M221 49h2v8h2v3h2v6l8 4 4 5h4v3h-42v-3h4l4-5 8-4v-6h2v-3h2z"/>
+  <path fill="#555" d="M218 62h3v2h-3zM223 62h3v2h-3zM218 58h8v1h-8zM205 75h34v2h-34z"/>
+  <path fill="#161616" d="M0 70h157v7h19v4h15v-5h12v5h30v-3h23v-8h144v108H0z"/>
+  <path fill="url(#lit)" d="M110 77h42v5h17v5h26v-5h8v8h12v-6h23v-4h16v-7h50v33H110z"/>
+  <use xlink:href="#temple" transform="translate(110 39) scale(.68)"/>
+  <use xlink:href="#temple" transform="translate(157 71) scale(.34)"/>
+  <!-- Modern shop fronts -->
+  <path fill="#101010" d="M241 113V80l27-12v-9l29-9V37l37-11V14l66-12v132z"/>
+  <path fill="url(#lattice)" d="M247 87l20-7v21l-20 7zM274 72l23-8v42l-23 6zM308 52l92-21v18l-92 18zM343 18l57-10v12l-57 11zM315 85l85-13v49h-85z"/>
+  <path stroke="#888" stroke-width="3" d="M300 44l100-23M300 75l100-20M287 117V67M308 126V44M329 127V83M358 127V76M381 127V72"/>
+  <path fill="url(#tiles)" d="M300 76l100-18v12l-102 17z"/>
+  <path fill="#ddd" d="M298 86l102-17v3L298 88z"/>
+  <use xlink:href="#temple" x="49" y="8"/>
+  <!-- Illuminated cinema screens on the two corner buildings -->
+  <g transform="translate(12 84)">
+    <use xlink:href="#screen"/>
+    <path fill="#ccc" d="M20 5h3l9 5h10l9-5h3v13h2v6h-4v3h-7v2H29v-2h-7v-3h-4v-6h2z"/>
+    <path fill="#777" d="M22 8l6 4-6 2zM52 8l-6 4 6 2zM33 10h2v3h-2zM37 10h2v4h-2zM41 10h2v3h-2z"/>
+    <path fill="#111" d="M25 15h8v5h-8zM41 15h8v5h-8zM35 20h4v2h-4zM31 23h12v2H31z"/>
+    <path fill="#fff" d="M26 15h3v2h-3zM42 15h3v2h-3zM11 19l14 3v1l-14-2zM11 25l14-1v1l-14 2zM63 19l-14 3v1l14-2zM63 25l-14-1v1l14 2zM35 24h5v4h-5z"/>
+  </g>
+  <g transform="translate(318 80)">
+    <use xlink:href="#screen"/>
+    <path fill="#aaa" d="M13 9h8v4h6v4h6v4h6v4h6v2h-9v-4h-6v-4h-6v-4h-6v-4h-5z"/>
+    <path fill="#fff" d="M47 7h6v10h7L50 27 40 17h7z"/>
+  </g>
+  <!-- Crossing and street life -->
+  <path fill="#141414" d="M0 134h128l65-28h14l65 28h128v44H0z"/>
+  <use xlink:href="#side"/>
+  <use xlink:href="#side" transform="translate(400 0) scale(-1 1)"/>
+  <path stroke="#ddd" stroke-width="5" stroke-dasharray="7 6" d="M145 133h110"/>
+  <path stroke="#eee" stroke-width="10" stroke-dasharray="14 10" d="M49 168h302"/>
+  <path fill="#aaa" d="M199 112h2v3h-2zM199 119h2v5h-2z"/>
+  <use xlink:href="#car" transform="translate(93 127) scale(1.32)"/>
+  <use xlink:href="#car" transform="translate(210 114) scale(.44)"/>
+  <use xlink:href="#cat" x="34" y="118"/>
+  <use xlink:href="#cat" x="307" y="116"/>
+  <path fill="#ddd" d="M350 122h4l2-4 3 6h10l4-5-1 6-3 2v5h-2l-2-4h-5l-2 4h-2v-6h-6z"/>
+  <path fill="#222" d="M354 123h2v1h-2zM360 124h5v3h-5z"/>
+</svg>
