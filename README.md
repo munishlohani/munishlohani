@@ -14,6 +14,6 @@ Hi, I'm Munish, an Applied Math and CS student at Duke Kunshan University.
 <br>
 * Email: <a href="mailto:munish.lohani@gmail.com">munish.lohani@gmail.com</a>
 * LinkedIn: <a href="https://www.linkedin.com/in/munish-lohani/">munish-lohani</a>
-* Website: <a href="https:munishlohani.com.no">munishlohani.com.np</a>
+* Website: <a href="https://munishlohani.com.np">munishlohani.com.np</a>
 
 
