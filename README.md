@@ -35,9 +35,6 @@
 $ cat about.txt
 
 Hi, I'm Munish : )
-
-I build small projects to learn
-how machine learning works.
 </pre>
 
 <!-- 02 / CURRENT STATUS -->
@@ -49,7 +46,6 @@ how machine learning works.
 
 $ cat current_status.txt
 
-[+] exploring AI
 [+] building random projects
 [~] figuring things out
 </pre>
@@ -98,8 +94,6 @@ process completed successfully.
 $ ./contact.sh
 
 <a href="mailto:munish.lohani@gmail.com">munish.lohani@gmail.com</a>
-<a href="https://github.com/munishlohani">github.com/munishlohani</a>
-<a href="https://www.linkedin.com/in/munish-lohani/">linkedin.com/in/munish-lohani/</a>
 </pre>
 
 <pre>
